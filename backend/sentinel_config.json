@@ -1,0 +1,5 @@
+{
+    "api_key": "sk-f17db2670fce4f1692cfccf9d705185f",
+    "base_url": "https://api.deepseek.com",
+    "model": "deepseek-v4-flash"
+}

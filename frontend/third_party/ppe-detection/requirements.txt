@@ -1,0 +1,7 @@
+ultralytics
+opencv-python
+streamlit
+matplotlib
+openai
+python-dotenv
+pathlib
